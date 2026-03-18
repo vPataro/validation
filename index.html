@@ -1,0 +1,42 @@
+<html>
+	<head>
+		<title> Primeiro Formulário </title>
+		<meta charset="utf-8">
+		<style>
+.button {
+  background-color: ORANGE;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+</STYLE>
+	</head>
+		<body>
+		<br><br><center>
+		<table border="4" bgcolor="black">
+			<tr><td><br>
+			<form action = "verifica.php" method = "post"> 
+			
+				<font color="white">NOME:</font>  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>
+				<input type="text" placeholder="EX: JOÃO" name="txtNome" size="35" maxlength="35"> &nbsp; <br>
+				<font color="white">CPF:</font>  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>
+				<input type="text" placeholder="EX: 123.456.789-00" name="txtCpf" size="35" maxlength="11"> &nbsp; <br>
+				<font color="white">EMAIL:</font> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>
+				<input align="left" type="text" placeholder="EX: exemplo@email.com" name="txtEmail" size="35" maxlength="25"> <br>
+				<font color="white">Cidade:</font> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>
+				<input type="text" placeholder="EX: Jaú" name="txtCidade" size="35" maxlength="35"> <br>
+				<font color="white">Estado:</font> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>
+				<input type="text" placeholder="EX: SP" name="txtEstado" maxlength="2"> <br>
+				<font color="white">Comentário:</font> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>
+				<textarea id="w3review" placeholder="Digite sua opinião sobre nosso site..." name="txtComentario" rows="4" cols="50"></textarea> <br>
+				<input type="submit" value="Enviar" class="button">
+			</form> </td></tr>
+			</center>
+		</body>
+</html>
